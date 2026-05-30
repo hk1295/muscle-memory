@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Hermes runtime
+.cache/
+venv/
+.env
+
+# Data files (keep manifest but exclude heavy data)
+scripts/data/*.json
+scripts/data/*.csv
